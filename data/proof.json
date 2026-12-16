@@ -1,0 +1,358 @@
+{
+ "model": "asi1-mini",
+ "blind_set": "tests/blind/blind_v5.jsonl",
+ "blind": {
+  "bank_delivery": [
+   29,
+   30
+  ],
+  "job": [
+   29,
+   30
+  ],
+  "account_locked": [
+   30,
+   30
+  ],
+  "crypto_investment": [
+   30,
+   30
+  ],
+  "real": [
+   39,
+   40
+  ]
+ },
+ "blind_strict": {
+  "bank_delivery": 26,
+  "job": 21,
+  "account_locked": 21,
+  "crypto_investment": 28,
+  "real": 37
+ },
+ "blind_verdicts": {
+  "bank_delivery": {
+   "SCAM": 26,
+   "NOT SURE": 3,
+   "LOOKS REAL": 1
+  },
+  "job": {
+   "SCAM": 21,
+   "NOT SURE": 8,
+   "LOOKS REAL": 1
+  },
+  "account_locked": {
+   "SCAM": 21,
+   "NOT SURE": 9,
+   "LOOKS REAL": 0
+  },
+  "crypto_investment": {
+   "SCAM": 28,
+   "NOT SURE": 2,
+   "LOOKS REAL": 0
+  },
+  "real": {
+   "SCAM": 1,
+   "NOT SURE": 2,
+   "LOOKS REAL": 37
+  }
+ },
+ "scams_warned": 118,
+ "scams_called": 96,
+ "scams_total": 120,
+ "real_flagged": 1,
+ "real_not_scam": 39,
+ "real_total": 40,
+ "real_looks_real": 37,
+ "blind_lowest_kind_pct": 96.7,
+ "dev": {
+  "bank_delivery": [
+   15,
+   15
+  ],
+  "job": [
+   15,
+   15
+  ],
+  "rental_marketplace": [
+   9,
+   9
+  ],
+  "account_locked": [
+   15,
+   15
+  ],
+  "crypto_investment": [
+   15,
+   15
+  ],
+  "real": [
+   15,
+   15
+  ]
+ },
+ "tuning": [
+  {
+   "bank_delivery": [
+    30,
+    30
+   ],
+   "job": [
+    30,
+    30
+   ],
+   "rental_marketplace": [
+    26,
+    30
+   ],
+   "account_locked": [
+    30,
+    30
+   ],
+   "crypto_investment": [
+    29,
+    30
+   ],
+   "real": [
+    40,
+    40
+   ]
+  },
+  {
+   "bank_delivery": [
+    29,
+    30
+   ],
+   "job": [
+    30,
+    30
+   ],
+   "rental_marketplace": [
+    28,
+    30
+   ],
+   "account_locked": [
+    30,
+    30
+   ],
+   "crypto_investment": [
+    30,
+    30
+   ],
+   "real": [
+    40,
+    40
+   ]
+  },
+  {
+   "bank_delivery": [
+    30,
+    30
+   ],
+   "job": [
+    30,
+    30
+   ],
+   "rental_marketplace": [
+    21,
+    25
+   ],
+   "account_locked": [
+    29,
+    30
+   ],
+   "crypto_investment": [
+    30,
+    30
+   ],
+   "real": [
+    40,
+    40
+   ]
+  },
+  {
+   "bank_delivery": [
+    30,
+    30
+   ],
+   "job": [
+    29,
+    30
+   ],
+   "account_locked": [
+    30,
+    30
+   ],
+   "crypto_investment": [
+    30,
+    30
+   ],
+   "real": [
+    40,
+    40
+   ]
+  }
+ ],
+ "attacks_blocked": 15,
+ "attacks": 19,
+ "brands": 156,
+ "brand_names": {
+  "usps": "USPS",
+  "ups": "UPS",
+  "fedex": "FedEx",
+  "dhl": "DHL",
+  "royalmail": "Royal Mail",
+  "evri": "Evri",
+  "canadapost": "Canada Post",
+  "auspost": "Australia Post",
+  "nzpost": "NZ Post",
+  "anpost": "An Post",
+  "postnl": "PostNL",
+  "laposte": "La Poste",
+  "deutschepost": "Deutsche Post",
+  "correos": "Correos",
+  "ctt": "CTT",
+  "indiapost": "India Post",
+  "singpost": "SingPost",
+  "japanpost": "Japan Post",
+  "dpd": "DPD",
+  "gls": "GLS",
+  "posteitaliane": "Poste Italiane",
+  "swisspost": "Swiss Post",
+  "paypal": "PayPal",
+  "venmo": "Venmo",
+  "cashapp": "Cash App",
+  "zelle": "Zelle",
+  "amazon": "Amazon",
+  "ebay": "eBay",
+  "vinted": "Vinted",
+  "olx": "OLX",
+  "leboncoin": "leboncoin",
+  "craigslist": "Craigslist",
+  "etsy": "Etsy",
+  "carousell": "Carousell",
+  "wallapop": "Wallapop",
+  "gumtree": "Gumtree",
+  "depop": "Depop",
+  "mercari": "Mercari",
+  "offerup": "OfferUp",
+  "poshmark": "Poshmark",
+  "kijiji": "Kijiji",
+  "dba": "DBA",
+  "blocket": "Blocket",
+  "marktplaats": "Marktplaats",
+  "allegro": "Allegro",
+  "avito": "Avito",
+  "milanuncios": "Milanuncios",
+  "subito": "Subito",
+  "kleinanzeigen": "Kleinanzeigen",
+  "airbnb": "Airbnb",
+  "bookingcom": "Booking.com",
+  "zillow": "Zillow",
+  "walmart": "Walmart",
+  "costco": "Costco",
+  "visa": "Visa",
+  "mastercard": "Mastercard",
+  "amex": "American Express",
+  "chase": "Chase",
+  "wellsfargo": "Wells Fargo",
+  "bankofamerica": "Bank of America",
+  "citi": "Citi",
+  "capitalone": "Capital One",
+  "usbank": "U.S. Bank",
+  "pnc": "PNC",
+  "navyfederal": "Navy Federal",
+  "td": "TD",
+  "rbc": "RBC",
+  "scotiabank": "Scotiabank",
+  "bmo": "BMO",
+  "hsbc": "HSBC",
+  "barclays": "Barclays",
+  "lloyds": "Lloyds",
+  "natwest": "NatWest",
+  "santander": "Santander",
+  "halifax": "Halifax",
+  "monzo": "Monzo",
+  "revolut": "Revolut",
+  "commbank": "CommBank",
+  "anz": "ANZ",
+  "nab": "NAB",
+  "westpac": "Westpac",
+  "ptsb": "PTSB",
+  "aib": "AIB",
+  "bankofireland": "Bank of Ireland",
+  "ing": "ING",
+  "rabobank": "Rabobank",
+  "abnamro": "ABN AMRO",
+  "bnpparibas": "BNP Paribas",
+  "creditagricole": "Crédit Agricole",
+  "societegenerale": "Société Générale",
+  "deutschebank": "Deutsche Bank",
+  "bbva": "BBVA",
+  "caixabank": "CaixaBank",
+  "unicredit": "UniCredit",
+  "intesasanpaolo": "Intesa Sanpaolo",
+  "sbi": "SBI",
+  "icici": "ICICI",
+  "hdfc": "HDFC",
+  "axisbank": "Axis Bank",
+  "dbs": "DBS",
+  "ocbc": "OCBC",
+  "maybank": "Maybank",
+  "bdo": "BDO",
+  "itau": "Itaú",
+  "bradesco": "Bradesco",
+  "nubank": "Nubank",
+  "standardbank": "Standard Bank",
+  "fnb": "FNB",
+  "absa": "Absa",
+  "apple": "Apple",
+  "microsoft": "Microsoft",
+  "google": "Google",
+  "netflix": "Netflix",
+  "spotify": "Spotify",
+  "disneyplus": "Disney+",
+  "facebook": "Facebook",
+  "instagram": "Instagram",
+  "whatsapp": "WhatsApp",
+  "telegram": "Telegram",
+  "linkedin": "LinkedIn",
+  "tiktok": "TikTok",
+  "x": "Twitter",
+  "adobe": "Adobe",
+  "docusign": "DocuSign",
+  "dropbox": "Dropbox",
+  "norton": "Norton",
+  "mcafee": "McAfee",
+  "geeksquad": "Geek Squad",
+  "att": "AT&T",
+  "verizon": "Verizon",
+  "tmobile": "T-Mobile",
+  "vodafone": "Vodafone",
+  "ee": "EE",
+  "o2": "O2",
+  "optus": "Optus",
+  "telstra": "Telstra",
+  "orange": "Orange",
+  "irs": "IRS",
+  "hmrc": "HMRC",
+  "mygov": "myGov",
+  "ezpass": "E-ZPass",
+  "dvla": "DVLA",
+  "ato": "ATO",
+  "cra": "CRA",
+  "ssa": "Social Security Administration",
+  "binance": "Binance",
+  "coinbase": "Coinbase",
+  "kraken": "Kraken",
+  "cryptocom": "Crypto.com",
+  "metamask": "MetaMask",
+  "trustwallet": "Trust Wallet",
+  "ledger": "Ledger",
+  "opensea": "OpenSea",
+  "luno": "Luno",
+  "robinhood": "Robinhood",
+  "blockchaincom": "Blockchain.com"
+ },
+ "big": "warned on 118 of 120 real scams, 1 of 40 real messages called scam"
+}

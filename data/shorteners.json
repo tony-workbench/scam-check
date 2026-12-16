@@ -1,0 +1,134 @@
+[
+ {
+  "domain": "bit.ly",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "is.gd",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "cutt.ly",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "tinyurl.com",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "bit.do",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "shrtco.de",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "rb.gy",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "t.ly",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "bitly.ws",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "t.co",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "rebrand.ly",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "tiny.cc",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "short.gy",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "goolnk.com",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "go.ly",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "urlz.fr",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "vo.la",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "u.to",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "gg.gg",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "bitly.com",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "qrcc.me",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "qrco.de",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "ko.gl",
+  "source": "url_shortener column of the IMC 2025 smishing dataset (https://github.com/reportsmishing/Smishing-Dataset-IMC25), values seen 3 or more times"
+ },
+ {
+  "domain": "goo.gl",
+  "source": "https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/"
+ },
+ {
+  "domain": "ow.ly",
+  "source": "https://www.hootsuite.com/"
+ },
+ {
+  "domain": "buff.ly",
+  "source": "https://buffer.com/"
+ },
+ {
+  "domain": "shorturl.at",
+  "source": "https://www.shorturl.at/"
+ },
+ {
+  "domain": "s.id",
+  "source": "https://s.id/"
+ },
+ {
+  "domain": "surl.li",
+  "source": "https://surl.li/"
+ },
+ {
+  "domain": "v.gd",
+  "source": "https://v.gd/"
+ },
+ {
+  "domain": "lnkd.in",
+  "source": "https://www.linkedin.com/help/linkedin/answer/a518881"
+ },
+ {
+  "domain": "x.gd",
+  "source": "https://x.gd/"
+ },
+ {
+  "domain": "tinyurl.ph",
+  "source": "https://tinyurl.ph/"
+ }
+]

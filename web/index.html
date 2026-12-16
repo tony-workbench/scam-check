@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam Check</title>
+<meta name="description" content="Forward any strange message: scam or real, and why.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="logo" src="img/logo.jpg" alt="">Scam Check</div>
+  <a class="top-link" id="chat-link" href="#">Chat in ASI:One</a>
+</header>
+
+<main>
+  <h1 class="headline">Got a strange message?<br><em>Scam or real, and why.</em></h1>
+
+  <section class="stage" id="stage" aria-live="polite">
+    <article class="phone" id="phone">
+      <div class="phone-top"><span class="from" id="from">Text message</span></div>
+      <div class="bubble" id="bubble"></div>
+    </article>
+
+    <div class="arrow" aria-hidden="true"><span></span></div>
+
+    <article class="answer" id="answer">
+      <div class="stamp" id="stamp"></div>
+      <p class="caution" id="caution" hidden></p>
+      <div class="proof" id="proof"></div>
+      <ul class="chips" id="chips"></ul>
+    </article>
+
+    <article class="score" id="score">
+      <div class="big" id="big"></div>
+      <ul class="kinds" id="kinds"></ul>
+    </article>
+  </section>
+
+  <div class="receipt" id="receipt" aria-live="polite"></div>
+
+  <nav class="rail" id="rail" aria-label="Steps">
+    <button data-step="1">Fake link</button>
+    <button data-step="2">Not your bank</button>
+    <button data-step="3">Job offer</button>
+    <button data-step="4">Real message</button>
+    <button data-step="5">Not sure</button>
+    <button data-step="6">Score</button>
+  </nav>
+
+  <section class="below">
+    <div class="use">
+      <h2>Use it from your agent</h2>
+      <pre tabindex="0" role="region" aria-label="Code example"><code>from scam_check.client import check
+reply = await check(ctx, message_text)
+reply.verdict, [r["line"] for r in reply.reasons]</code></pre>
+      <p>Scam Check on Fetch.ai: <code id="addr"></code></p>
+    </div>
+    <details class="run">
+      <summary>Every message of the recorded real run</summary>
+      <ol id="run-steps"></ol>
+    </details>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+[
+ {
+  "domain": "gmail.com",
+  "source": "https://mail.google.com/"
+ },
+ {
+  "domain": "googlemail.com",
+  "source": "https://mail.google.com/"
+ },
+ {
+  "domain": "yahoo.com",
+  "source": "https://mail.yahoo.com/"
+ },
+ {
+  "domain": "yahoo.co.uk",
+  "source": "https://mail.yahoo.com/"
+ },
+ {
+  "domain": "ymail.com",
+  "source": "https://mail.yahoo.com/"
+ },
+ {
+  "domain": "hotmail.com",
+  "source": "https://outlook.live.com/"
+ },
+ {
+  "domain": "outlook.com",
+  "source": "https://outlook.live.com/"
+ },
+ {
+  "domain": "live.com",
+  "source": "https://outlook.live.com/"
+ },
+ {
+  "domain": "msn.com",
+  "source": "https://outlook.live.com/"
+ },
+ {
+  "domain": "aol.com",
+  "source": "https://mail.aol.com/"
+ },
+ {
+  "domain": "icloud.com",
+  "source": "https://www.icloud.com/mail"
+ },
+ {
+  "domain": "me.com",
+  "source": "https://www.icloud.com/mail"
+ },
+ {
+  "domain": "mail.com",
+  "source": "https://www.mail.com/"
+ },
+ {
+  "domain": "gmx.com",
+  "source": "https://www.gmx.com/"
+ },
+ {
+  "domain": "gmx.de",
+  "source": "https://www.gmx.net/"
+ },
+ {
+  "domain": "gmx.net",
+  "source": "https://www.gmx.net/"
+ },
+ {
+  "domain": "web.de",
+  "source": "https://web.de/"
+ },
+ {
+  "domain": "proton.me",
+  "source": "https://proton.me/mail"
+ },
+ {
+  "domain": "protonmail.com",
+  "source": "https://proton.me/mail"
+ },
+ {
+  "domain": "yandex.com",
+  "source": "https://mail.yandex.com/"
+ },
+ {
+  "domain": "yandex.ru",
+  "source": "https://mail.yandex.ru/"
+ },
+ {
+  "domain": "mail.ru",
+  "source": "https://mail.ru/"
+ },
+ {
+  "domain": "qq.com",
+  "source": "https://mail.qq.com/"
+ },
+ {
+  "domain": "163.com",
+  "source": "https://mail.163.com/"
+ },
+ {
+  "domain": "126.com",
+  "source": "https://mail.126.com/"
+ },
+ {
+  "domain": "zoho.com",
+  "source": "https://www.zoho.com/mail/"
+ },
+ {
+  "domain": "sfr.fr",
+  "source": "https://webmail.sfr.fr/"
+ },
+ {
+  "domain": "orange.fr",
+  "source": "https://messagerie.orange.fr/"
+ },
+ {
+  "domain": "laposte.net",
+  "source": "https://www.laposte.net/"
+ },
+ {
+  "domain": "libero.it",
+  "source": "https://mail.libero.it/"
+ },
+ {
+  "domain": "rediffmail.com",
+  "source": "https://mail.rediff.com/"
+ },
+ {
+  "domain": "comcast.net",
+  "source": "https://xfinity.com/email"
+ },
+ {
+  "domain": "att.net",
+  "source": "https://currently.att.yahoo.com/"
+ },
+ {
+  "domain": "verizon.net",
+  "source": "https://www.verizon.com/"
+ },
+ {
+  "domain": "btinternet.com",
+  "source": "https://www.bt.com/email"
+ },
+ {
+  "domain": "seznam.cz",
+  "source": "https://email.seznam.cz/"
+ },
+ {
+  "domain": "wp.pl",
+  "source": "https://poczta.wp.pl/"
+ },
+ {
+  "domain": "o2.pl",
+  "source": "https://poczta.o2.pl/"
+ },
+ {
+  "domain": "t-online.de",
+  "source": "https://email.t-online.de/"
+ }
+]

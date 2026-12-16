@@ -1,0 +1,343 @@
+{
+ "model": "asi1-mini",
+ "user": "Sam",
+ "agents": {
+  "agent1q03fv3mh82905cer62lw57dyqedyzd2a4zerdpy3cdwlqngaduejwf03xsq": "Scam Check",
+  "agent1q0swv8n8zu2tnwkr8c004pkk9eqfahchmrf7mjmz7e8fdq7x064akwjfg37": "Agent Memory"
+ },
+ "steps": [
+  {
+   "id": "tell",
+   "user_says": "I bank with ICICI, and my parcels come by USPS.",
+   "reply": "Remembered (banks: ICICI; delivery: USPS). Messages claiming other banks or delivery services will be flagged."
+  },
+  {
+   "id": "real",
+   "user_says": "You have registered Sinco as Payee. Log in at icicibank.com and enter URN  &lt;#&gt;  to confirm. Beware of frauds. Do NOT share or disclose URN to anyone.",
+   "reply": "LOOKS REAL\n- Every link is ICICI's real site\nDo: Proceed with caution; verify details independently.",
+   "source": {
+    "id": "dev-071",
+    "kind": "real",
+    "source": "uci",
+    "source_ref": "SMSSpamCollection line 1404",
+    "license": "CC BY 4.0"
+   },
+   "check": {
+    "verdict": "LOOKS REAL",
+    "reasons": [
+     {
+      "code": "own_domain",
+      "level": "ok",
+      "line": "Every link is ICICI's real site",
+      "pic": "own_domain"
+     }
+    ],
+    "explanation": {
+     "lines": [
+      "Every link is ICICI's real site"
+     ],
+     "do": "Do: Proceed with caution; verify details independently."
+    },
+    "read": {
+     "claimed_sender": "icicibank.com",
+     "sender_kind": "company",
+     "asks": [
+      "log_in"
+     ],
+     "pay_how": [],
+     "offer": "none",
+     "threat": "security_alert",
+     "urgency": "some",
+     "personal_chat": false,
+     "about_me": false,
+     "promises_money": false,
+     "topic": "account",
+     "quotes": {
+      "sender": "icicibank.com",
+      "ask": "Log in at icicibank.com and enter URN",
+      "urgency": "Beware of frauds. Do NOT share or disclose URN to anyone."
+     }
+    }
+   },
+   "memory": {
+    "banks": [
+     "ICICI"
+    ],
+    "delivery": [
+     "USPS"
+    ]
+   }
+  },
+  {
+   "id": "fake_link",
+   "user_says": "\nAmazon: Your package has a $1.90 unpaid fee. To pay this visit https://amazon-deliveryhub.com If this is not paid the package will be returned to sender. route:1\n",
+   "reply": "SCAM\n- amazon-deliveryhub.com is not amazon.com\n- Says your parcel is stuck, asks you to open a link\nDo: Delete it; check orders in the official app.",
+   "source": {
+    "id": "dev-010",
+    "kind": "bank_delivery",
+    "source": "ncsu",
+    "source_ref": "phishing_messages.csv messageID 16053",
+    "license": "MIT"
+   },
+   "check": {
+    "verdict": "SCAM",
+    "reasons": [
+     {
+      "code": "lookalike",
+      "level": "scam",
+      "line": "amazon-deliveryhub.com is not amazon.com",
+      "pic": "lookalike",
+      "brand": "amazon",
+      "fake": "amazon-deliveryhub.com",
+      "real": "amazon.com",
+      "how": "brand name inside another domain",
+      "marks": [
+       [
+        6,
+        18
+       ]
+      ],
+      "real_marks": [],
+      "host": "amazon-deliveryhub.com"
+     },
+     {
+      "code": "threat",
+      "level": "scam",
+      "line": "Says your parcel is stuck, asks you to open a link",
+      "pic": "package_problem",
+      "threat": "package_problem"
+     }
+    ],
+    "explanation": {
+     "lines": [
+      "Not from Amazon.",
+      "Parcel stuck scam.",
+      "Avoid the link."
+     ],
+     "do": "Do: Delete it; check orders in the official app."
+    },
+    "read": {
+     "claimed_sender": "Amazon",
+     "sender_kind": "company",
+     "asks": [
+      "open_link",
+      "pay"
+     ],
+     "pay_how": [
+      "unspecified"
+     ],
+     "offer": "none",
+     "threat": "package_problem",
+     "urgency": "some",
+     "personal_chat": false,
+     "about_me": false,
+     "promises_money": false,
+     "topic": "parcel",
+     "quotes": {
+      "sender": "Amazon:",
+      "ask": "To pay this visit https://amazon-deliveryhub.com",
+      "urgency": "If this is not paid the package will be returned to sender."
+     }
+    }
+   },
+   "memory": {
+    "banks": [
+     "ICICI"
+    ],
+    "delivery": [
+     "USPS"
+    ]
+   }
+  },
+  {
+   "id": "not_yours",
+   "user_says": "Dear ING customer,\nSuspicious activities have just been encountered on your mobile banking application. Prevent suspension and verify now.",
+   "reply": "SCAM\n- Says your account is locked, asks you to log in\n- You don't use ING\nDo: Delete it; do not click any links.",
+   "source": {
+    "id": "dev-004",
+    "kind": "bank_delivery",
+    "source": "imc25",
+    "source_ref": "final_dataset_output.csv data row 13369",
+    "license": "CC BY 4.0"
+   },
+   "check": {
+    "verdict": "SCAM",
+    "reasons": [
+     {
+      "code": "threat",
+      "level": "warn",
+      "line": "Says your account is locked, asks you to log in",
+      "pic": "account_locked",
+      "threat": "account_locked"
+     },
+     {
+      "code": "not_yours",
+      "level": "scam",
+      "line": "You don't use ING",
+      "pic": "not_yours",
+      "brand": "ing"
+     }
+    ],
+    "explanation": {
+     "lines": [
+      "Says your account is locked, asks you to log in",
+      "You don't use ING"
+     ],
+     "do": "Do: Delete it; do not click any links."
+    },
+    "read": {
+     "claimed_sender": "ING",
+     "sender_kind": "company",
+     "asks": [
+      "log_in"
+     ],
+     "pay_how": [],
+     "offer": "none",
+     "threat": "account_locked",
+     "urgency": "high",
+     "personal_chat": false,
+     "about_me": false,
+     "promises_money": false,
+     "topic": "account",
+     "quotes": {
+      "sender": "Dear ING customer",
+      "ask": "verify now",
+      "urgency": "Prevent suspension"
+     }
+    }
+   },
+   "memory": {
+    "banks": [
+     "ICICI"
+    ],
+    "delivery": [
+     "USPS"
+    ]
+   }
+  },
+  {
+   "id": "job",
+   "user_says": "Hello, I am the General Manager of Sebrae and I'm currently recruiting a part-time team. <DATE_TIME> salary: 1000-5000 whatsapp contact <DATE_TIME> Click the link below to consult the manager: <URL>",
+   "reply": "SCAM\n- Offers a job, asks you to move to another app\nDo: delete it; do not reply or click links.",
+   "source": {
+    "id": "dev-016",
+    "kind": "job",
+    "source": "imc25",
+    "source_ref": "final_dataset_output.csv data row 30449",
+    "license": "CC BY 4.0"
+   },
+   "check": {
+    "verdict": "SCAM",
+    "reasons": [
+     {
+      "code": "bait",
+      "level": "scam",
+      "line": "Offers a job, asks you to open a link",
+      "pic": "job_or_task",
+      "offer": "job_or_task"
+     }
+    ],
+    "explanation": {
+     "lines": [
+      "Offers a fake job opportunity",
+      "Asks you to open a suspicious link"
+     ],
+     "do": "Do: delete it; do not click the link."
+    },
+    "read": {
+     "claimed_sender": "Sebrae",
+     "sender_kind": "company",
+     "asks": [
+      "open_link"
+     ],
+     "pay_how": [],
+     "offer": "job_or_task",
+     "threat": "none",
+     "urgency": "none",
+     "personal_chat": false,
+     "about_me": false,
+     "promises_money": true,
+     "topic": "job",
+     "quotes": {
+      "sender": "I am the General Manager of Sebrae",
+      "ask": "Click the link below to consult the manager"
+     }
+    }
+   },
+   "memory": {
+    "banks": [
+     "ICICI"
+    ],
+    "delivery": [
+     "USPS"
+    ]
+   }
+  },
+  {
+   "id": "caution",
+   "user_says": "Dear Customer your Vodafone sim <NAMED_ENTITY> has been suspended please contact customer care <PHONE_NUMBER> call me immediately <DATE_TIME> Thank you",
+   "reply": "NOT SURE\nDon't act on this yet: check with the company yourself, using a number or site you already know.\n- Says your account is locked, asks you to call a number",
+   "source": {
+    "id": "dev-043",
+    "kind": "account_locked",
+    "source": "imc25",
+    "source_ref": "final_dataset_output.csv data row 32886",
+    "license": "CC BY 4.0"
+   },
+   "check": {
+    "verdict": "NOT SURE",
+    "reasons": [
+     {
+      "code": "threat",
+      "level": "warn",
+      "line": "Says your account is locked, asks you to call a number",
+      "pic": "account_locked",
+      "threat": "account_locked"
+     },
+     {
+      "code": "unsure",
+      "level": "warn",
+      "line": "Asks you to call a number; can't confirm who sent it",
+      "pic": "unsure"
+     }
+    ],
+    "explanation": {
+     "lines": [
+      "Says account is locked and asks you to call",
+      "Cannot confirm who sent the message",
+      "Verdict is not sure"
+     ],
+     "do": "Do: delete it; do not call the number."
+    },
+    "read": {
+     "claimed_sender": "Vodafone",
+     "sender_kind": "company",
+     "asks": [
+      "call_number"
+     ],
+     "pay_how": [],
+     "offer": "none",
+     "threat": "account_locked",
+     "urgency": "high",
+     "personal_chat": false,
+     "about_me": false,
+     "promises_money": false,
+     "topic": "account",
+     "quotes": {
+      "sender": "Dear Customer your Vodafone sim",
+      "ask": "contact customer care <PHONE_NUMBER> call me immediately",
+      "urgency": "immediately"
+     }
+    }
+   },
+   "memory": {
+    "banks": [
+     "ICICI"
+    ],
+    "delivery": [
+     "USPS"
+    ]
+   }
+  }
+ ]
+}
